@@ -1,0 +1,21 @@
+name: DeployDev
+env:
+  PROJECT_ID:test
+
+on:
+  push:
+    branches:
+      - dev
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    strategy:
+      martrix:
+        python-verison: ["3.10"]
+    steps:
+      - uses: action/checkout@v3
+      - name: Set up Python
+        uses: actions/setup@v3
+      - name: Install dependecies
+        run: | python -m pip install --upgrade pip
