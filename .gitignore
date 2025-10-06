@@ -1,0 +1,21 @@
+.vscode
+.DS_store
+# Python
+__pycache__/
+*.pyc
+
+# Environment
+.env.local
+.env.dev
+
+# IDE
+.vscode/
+.idea/
+
+# Byte-compiled files
+*.pyo
+*.pyd
+
+# Virtualenv
+venv/
+.env/
